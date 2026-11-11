@@ -6,39 +6,24 @@
     <description>Updates für Zenbox</description>
     <language>de</language>
     <item>
-      <title>Version 1.4</title>
-      <pubDate>Wed, 23 Sep 2026 16:13:55 +0200</pubDate>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <title>Version 1.5</title>
+      <pubDate>Wed, 11 Nov 2026 15:25:16 +0100</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h3>Neu in Version 1.4</h3>
+<h3>Neu in Version 1.5</h3>
 
-<p><strong>Einstellungen, neu gedacht</strong></p>
+<p><strong>Jede Zenbox wird erkannt</strong></p>
 <ul>
-  <li>Die Einstellungen sind jetzt ein eigenes Fenster mit Menüpunkten links und Suchfeld: Tippe „passwort“ oder „kamera“ und du landest direkt in der richtigen Sektion. Öffnen über das Zahnrad in der Seitenleiste oder mit Cmd+Komma.</li>
-  <li>Neu darin: dein Profil mit Bild und Name, rein lokal. Und „Alle Daten löschen“ setzt Zenbox auf Wunsch komplett zurück, mit Bestätigung und Neustart ins Onboarding.</li>
-</ul>
-
-<p><strong>Zuverlässiger denn je</strong></p>
-<ul>
-  <li>Es läuft nur noch genau eine Zenbox. Bisher konnten zwei Instanzen parallel laufen (etwa nach einem Neustart), die sich nicht abgesprochen haben: Sperren wirkten wie Geister und Limit-Dialoge erschienen doppelt. Das ist vorbei.</li>
-  <li>Die Sperrseite im Browser gibt den Tab von selbst wieder frei, sobald nichts mehr blockt, und bringt dich zur ursprünglichen Seite zurück statt zur Startseite.</li>
-  <li>Der Dialog „Einmal öffnen“ bei Limits erscheint wieder ruhig und ohne Umleitungs-Karussell.</li>
-</ul>
-
-<p><strong>Behoben</strong></p>
-<ul>
-  <li>Der Zenbox-Scan nutzt jetzt zuverlässig die eingebaute Kamera. Vorher griff macOS gern zur iPhone-Kamera, und das Bild blieb schwarz, wenn das iPhone nicht bereit war.</li>
-  <li>Ein Klick aufs Dock-Icon öffnet das geschlossene Hauptfenster wieder.</li>
-  <li>Im Kalender-Tab zeigt ein Termin nur noch dann ein Schloss, wenn er wirklich sperrt.</li>
-  <li>Im Onboarding startet Enter den Zenbox-Scan.</li>
+  <li>Der Kamera-Scan erkennt jetzt auch die mintfarbene Zenbox. Bisher kam man mit ihr nicht durch die Einrichtung.</li>
+  <li>Farbige Modelle wie Capri werden noch zuverlässiger erkannt, auch auf hellem oder unruhigem Untergrund.</li>
 </ul>
       ]]></description>
-      <enclosure url="https://github.com/freigeist89/zenbox-updates/releases/download/v1.4/Zenbox-1.4.zip"
-                 length="64614925"
+      <enclosure url="https://github.com/freigeist89/zenbox-updates/releases/download/v1.5/Zenbox-1.5.zip"
+                 length="64478809"
                  type="application/octet-stream"
-                 sparkle:edSignature="hHOXyDkXEaGCxYAkrgecQrqNO2qZajNh96yl2mt0vNcHczYp9K4tvWrLrEufhjYQVJHjnXBHKoxld8jfcDHoBg==" />
+                 sparkle:edSignature="aeJBGnsWpjFUdEig1CbeJr1AlX+Xl8UkF95hS91k4jBx4vVk+tLWX5XI3nElb7c8gml0W9WDFwCgMjwb9b43Bg==" />
     </item>
   </channel>
 </rss>
