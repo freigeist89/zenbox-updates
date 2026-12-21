@@ -6,24 +6,77 @@
     <description>Updates für Zenbox</description>
     <language>de</language>
     <item>
-      <title>Version 1.5</title>
-      <pubDate>Wed, 11 Nov 2026 15:25:16 +0100</pubDate>
-      <sparkle:version>6</sparkle:version>
-      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+      <title>Version 2.0</title>
+      <pubDate>Mon, 21 Dec 2026 18:31:18 +0100</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h3>Neu in Version 1.5</h3>
+<h3>Neu in Version 2.0</h3>
 
-<p><strong>Jede Zenbox wird erkannt</strong></p>
+<p>Zenbox für Mac verlässt die Beta. Das Blockieren ist von Grund auf überarbeitet.</p>
+
+<p><strong>Neu: Dauersperre</strong></p>
 <ul>
-  <li>Der Kamera-Scan erkennt jetzt auch die mintfarbene Zenbox. Bisher kam man mit ihr nicht durch die Einrichtung.</li>
-  <li>Farbige Modelle wie Capri werden noch zuverlässiger erkannt, auch auf hellem oder unruhigem Untergrund.</li>
+  <li>Unter Routinen: Eine Sperrliste oder eine eigene Auswahl ist an den gewählten Wochentagen rund um die Uhr gesperrt, ganz ohne Session.</li>
+  <li>Ein Zenbox-Scan gibt sie für die eingestellte Zeit frei (1 bis 60 Minuten). Danach greift sie von selbst wieder, mit einer Mitteilung eine Minute vorher.</li>
+  <li>Bearbeiten, Ausschalten und Löschen gehen nur per Scan.</li>
 </ul>
+
+<p><strong>Mehr für Zeitpläne und Limits</strong></p>
+<ul>
+  <li>Urlaubsmodus: In einem Zeitraum starten keine Zeitpläne.</li>
+  <li>Zeitpläne können ein Enddatum haben oder erst per Zenbox-Scan enden.</li>
+  <li>Limits gelten auf Wunsch nur an bestimmten Wochentagen.</li>
+  <li>Ist ein Zeitlimit erreicht, gibt ein Zenbox-Scan ein paar Minuten für heute dazu. „Für heute ausschalten“ lässt sich je Limit abschalten.</li>
+  <li>Kurzbefehle „Sperre starten“ und „Session-Status prüfen“, auch für Siri und Spotlight.</li>
+</ul>
+
+<p><strong>Blockiert lückenlos</strong></p>
+<ul>
+  <li>Zenbox prüft jetzt alle Tabs in allen Fenstern, nicht nur den vorderen. Eine blockierte Seite in einem Hintergrund-Tab oder zweiten Fenster bleibt nicht mehr offen.</li>
+  <li>Neue Browser wie Dia werden von selbst erkannt. Web-Apps aus Chrome und Safari zählen mit.</li>
+  <li>Kann Zenbox einen Browser nicht lesen, bleibt er während einer Website-Sperre zu, statt alles durchzulassen. Sobald du die Freigabe erteilst, ist er wieder da.</li>
+  <li>Die Sperrseite zeigt die Restzeit und bringt dich nach dem Ende von selbst zurück zur Seite.</li>
+</ul>
+
+<p><strong>Feinere Regeln</strong></p>
+<ul>
+  <li>Einzelne Bereiche blockieren, zum Beispiel reddit.com/r/all.</li>
+  <li>Stichwörter in der Adresse blockieren, zum Beispiel *poker*.</li>
+  <li>Ausnahmen festlegen, zum Beispiel !youtube.com/watch.</li>
+</ul>
+
+<p><strong>Schwerer zu umgehen</strong></p>
+<ul>
+  <li>Zenbox bemerkt, wenn die Uhr umgestellt wird, und rechnet mit der echten Zeit weiter.</li>
+  <li>Wird die App während einer Sperre beendet, startet sie von selbst neu. Die laufende Session bleibt dabei erhalten, auch wenn Einstellungen von außen geändert wurden.</li>
+  <li>Wer eine Sperrliste während einer laufenden Sperre lockern will, muss vorher entsperren.</li>
+  <li>Neu unter Schutz: die Härtestufe. In strengen Sessions bleiben dann auch Terminal und Aktivitätsanzeige zu.</li>
+</ul>
+
+<p><strong>Übersichtlicher</strong></p>
+<ul>
+  <li>Neue Einführung in sechs Schritten, mit Anleitung für die Browser-Freigabe.</li>
+  <li>Der Start-Knopf ist immer sichtbar. Zeitplan, WLAN, Standort, Kalender und Abend liegen zusammen unter Routinen.</li>
+  <li>Die Menüleiste zeigt, was gerade blockiert ist und wie viel von deinen Limits heute noch frei ist.</li>
+  <li>Kann Zenbox etwas nicht blockieren, steht das deutlich oben in der App und in der Menüleiste.</li>
+</ul>
+
+<p><strong>Deine Daten</strong></p>
+<ul>
+  <li>Sichern und wiederherstellen: Sperrlisten, Limits, Routinen und Verlauf als eine Datei, auch für den Umzug auf einen anderen Mac.</li>
+  <li>Beschädigte Dateien setzen nichts mehr zurück. Zenbox greift auf die letzte gute Fassung zurück.</li>
+  <li>Website-Symbole kommen jetzt direkt von der jeweiligen Website, nicht mehr über einen Drittanbieter.</li>
+  <li>Neue Datenschutzerklärung in der App, dazu Support und Deinstallieren unter Einstellungen, Weiteres.</li>
+</ul>
+
+<p>Viele Texte, die bisher nur deutsch waren, sind jetzt auch auf Englisch, Spanisch und Französisch übersetzt.</p>
       ]]></description>
-      <enclosure url="https://github.com/freigeist89/zenbox-updates/releases/download/v1.5/Zenbox-1.5.zip"
-                 length="64478809"
+      <enclosure url="https://github.com/freigeist89/zenbox-updates/releases/download/v2.0/Zenbox-2.0.zip"
+                 length="65292146"
                  type="application/octet-stream"
-                 sparkle:edSignature="aeJBGnsWpjFUdEig1CbeJr1AlX+Xl8UkF95hS91k4jBx4vVk+tLWX5XI3nElb7c8gml0W9WDFwCgMjwb9b43Bg==" />
+                 sparkle:edSignature="z0D1CCe+ZYLATKyvRRimT6XPSyznzNHBeyRugQzuZhdCpYFcRJbh6n/Ws/Lk/kMChBbTz72onv4tyoXvmS4iCQ==" />
     </item>
   </channel>
 </rss>
